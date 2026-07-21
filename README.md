@@ -9,7 +9,7 @@ Welcome to my GitHub profile. I specialize in designing and building scalable, h
 ### 🌐 Connect with Me
 
 - **Portfolio:** [portfolio.bajabytes.com.mx](https://portfolio.bajabytes.com.mx/en/)
-- **LinkedIn:** [linkedin.com/in/miguel-rios-48a78a354](https://www.linkedin.com/in/miguel-rios-48a78a354)
+- **LinkedIn:** [linkedin.com/in/ing-miguel-rios](https://www.linkedin.com/in/ing-miguel-rios/)
 
 ---
 
