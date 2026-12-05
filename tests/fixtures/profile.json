@@ -1,0 +1,115 @@
+{
+  "seed": 1999,
+  "fullTitle": "Miguel Ríos — Full Stack Developer & Software Engineer",
+  "name": "MIGUEL RÍOS",
+  "role": "FULL STACK DEVELOPER · SOFTWARE ENGINEER",
+  "roleMobile": ["FULL STACK DEVELOPER", "SOFTWARE ENGINEER"],
+  "handle": "NEOMIKHE@MATRIX:~$",
+  "handleMobile": "NEOMIKHE@MATRIX",
+  "status": "STATUS: ONLINE",
+  "statusMobile": "ONLINE",
+  "phrases": ["Wake up, Neo...", "The Matrix has you...", "Follow the white rabbit."],
+  "links": [
+    {
+      "id": "portfolio",
+      "label": "PORTFOLIO",
+      "text": "miguelrios.me",
+      "href": "https://miguelrios.me/",
+      "icon": "@globe",
+      "alt": "Portfolio — miguelrios.me"
+    },
+    {
+      "id": "linkedin",
+      "label": "LINKEDIN",
+      "text": "/in/ing-miguel-rios",
+      "href": "https://www.linkedin.com/in/ing-miguel-rios/",
+      "icon": "@linkedin",
+      "alt": "LinkedIn — in/ing-miguel-rios"
+    },
+    {
+      "id": "email",
+      "label": "EMAIL",
+      "text": "miguelrios.contacto@gmail.com",
+      "href": "mailto:miguelrios.contacto@gmail.com",
+      "icon": "@mail",
+      "alt": "Email — miguelrios.contacto@gmail.com"
+    }
+  ],
+  "terminal": {
+    "prompt": "neo@matrix:~$",
+    "promptMobile": "~$",
+    "title": "neo@matrix: ~",
+    "commands": [
+      { "cmd": "whoami", "out": "Miguel Ríos — Full Stack Developer & Software Engineer" },
+      { "cmd": "cat focus.txt", "out": "Scalable web systems · APIs · Software architecture" },
+      { "cmd": "ls ~/interests", "out": "algorithms/  cybersecurity/  ai/  astronomy/" }
+    ]
+  },
+  "stack": [
+    {
+      "category": "LANGUAGES",
+      "items": [
+        { "name": "TypeScript", "icon": "typescript" },
+        { "name": "JavaScript", "icon": "javascript" },
+        { "name": "Go", "icon": "go" },
+        { "name": "Rust", "icon": "rust" },
+        { "name": "Python", "icon": "python" },
+        { "name": "Java", "icon": "openjdk" },
+        { "name": "C#", "icon": "@hex" },
+        { "name": "C++", "icon": "cplusplus" },
+        { "name": "C", "icon": "c" }
+      ]
+    },
+    {
+      "category": "FRONTEND & DESKTOP",
+      "items": [
+        { "name": "React", "icon": "react" },
+        { "name": "Next.js", "icon": "nextdotjs" },
+        { "name": "Tailwind CSS", "icon": "tailwindcss" },
+        { "name": "Electron", "icon": "electron" }
+      ]
+    },
+    {
+      "category": "BACKEND",
+      "items": [
+        { "name": "Node.js", "icon": "nodedotjs" },
+        { "name": "Express", "icon": "express" },
+        { "name": "Laravel", "icon": "laravel" },
+        { "name": "REST APIs", "icon": "@api" }
+      ]
+    },
+    {
+      "category": "DATA",
+      "items": [
+        { "name": "PostgreSQL", "icon": "postgresql" },
+        { "name": "MySQL", "icon": "mysql" },
+        { "name": "MariaDB", "icon": "mariadb" },
+        { "name": "SQL Server", "icon": "@db" },
+        { "name": "MongoDB", "icon": "mongodb" },
+        { "name": "Redis", "icon": "redis" },
+        { "name": "Supabase", "icon": "supabase" }
+      ]
+    },
+    {
+      "category": "CLOUD & DEVOPS",
+      "items": [
+        { "name": "Git", "icon": "git" },
+        { "name": "Docker", "icon": "docker" },
+        { "name": "CI/CD", "icon": "githubactions" },
+        { "name": "Cloudflare", "icon": "cloudflare" },
+        { "name": "Render", "icon": "render" },
+        { "name": "Web Hosting", "icon": "@server" }
+      ]
+    },
+    {
+      "category": "NETWORK & SECURITY",
+      "items": [
+        { "name": "Cisco", "icon": "cisco" },
+        { "name": "Fortinet", "icon": "fortinet" },
+        { "name": "Networking", "icon": "@net" },
+        { "name": "Network Security", "icon": "@shield" }
+      ]
+    }
+  ],
+  "footer": "[ END OF TRANSMISSION ]"
+}
