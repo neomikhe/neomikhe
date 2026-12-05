@@ -1,0 +1,20 @@
+{
+  "name": "neomikhe-profile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Generator for the neomikhe GitHub profile README: Matrix-style animated SVG assets built from profile.config.json.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@fontsource/jetbrains-mono": "^5.3.0",
+    "fast-xml-parser": "^5.12.1",
+    "opentype.js": "^2.0.0",
+    "simple-icons": "^16.39.0"
+  }
+}
